@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pagos con WhatsApp</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      text-align: center;
+    }
+    h1 {
+      margin-bottom: 25px;
+      color: #333;
+    }
+    .btn {
+      display: block;
+      width: 80%;
+      max-width: 300px;
+      margin: 12px auto;
+      padding: 16px;
+      font-size: 18px;
+      font-weight: bold;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      color: #fff;
+      text-decoration: none;
+      transition: opacity 0.2s ease;
+    }
+    .btn:hover { opacity: 0.9; }
+    .paypal { background: #0070ba; }
+  </style>
+</head>
+<body>
+  <h1>Elige tu monto y paga con PayPal</h1>
+
+  <!-- 19,99 € -->
+  <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=laracous8@gmail.com&item_name=Pago&amount=19.99&currency_code=EUR&return=https://wa.me/34613703726?text=Hola%2C%20he%20realizado%20el%20pago" class="btn paypal" target="_blank">
+    Pagar 19,99 €
+  </a>
+
+  <!-- 36,99 € -->
+  <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=laracous8@gmail.com&item_name=Pago&amount=36.99&currency_code=EUR&return=https://wa.me/34613703726?text=Hola%2C%20he%20realizado%20el%20pago" class="btn paypal" target="_blank">
+    Pagar 36,99 €
+  </a>
+
+  <!-- 52,69 € -->
+  <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=laracous8@gmail.com&item_name=Pago&amount=52.69&currency_code=EUR&return=https://wa.me/34613703726?text=Hola%2C%20he%20realizado%20el%20pago" class="btn paypal" target="_blank">
+    Pagar 52,69 €
+  </a>
+
+  <!-- 68,99 € -->
+  <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=laracous8@gmail.com&item_name=Pago&amount=68.99&currency_code=EUR&return=https://wa.me/34613703726?text=Hola%2C%20he%20realizado%20el%20pago" class="btn paypal" target="_blank">
+    Pagar 68,99 €
+  </a>
+
+</body>
+</html>
